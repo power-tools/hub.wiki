@@ -1,4 +1,9 @@
 ## Learning Links
+
 _a listing of materials I'd recommend going through before starting your own PowerTools Solution_
 
-* [Create React App with TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript) - Be sure to follow the whole guide I just start you here so that you create your react app with TypeScript.
+* [Create React App with TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript) - Be sure to follow the whole guide I just start you here so that you create your React App with TypeScript.
+* [Office-Fabric-UI](https://developer.microsoft.com/en-us/fabric#/get-started) - Check out the components page and get familiarized with what's available.
+* [Contribute to someone's repository](https://kbroman.org/github_tutorial/pages/fork.html) - this is a good guide on how to fork and pull request when you want to contribute
+* [Scott Durow's Killer TypeScript guide](https://community.dynamics.com/crm/b/develop1/archive/2018/07/17/let-s-start-typescript-part-2) - This saves a lot of time in that you use fiddler rules to avoid repeat deployments and get typescript in your debugging.
+* It wouldn't hurt to also have a foundational understanding of [nodejs](https://nodejs.org/en/about/), [webpack](https://webpack.js.org/), and [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html) if you don't have it already.
