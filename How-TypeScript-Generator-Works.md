@@ -21,3 +21,17 @@ To understand how TypeScript Generator works I offer up a crash course. It is as
 6. Type in ```yarn build``` into the terminal.  When this completes you should notice a build folder has been created.  That has all the necessary files to render TypeScript Generator in a Dynamics 365 instance without PowerTools.
 
 Through this effort we've used several technologies.  We used GitHub to fork a repo.  We used command line because we're grown-ups :grin: We used git bash to clone that repo to our desktop and add remotes.  We used VSCode as our IDE.  Then we used node package manager, which is packaged with NodeJS, to flesh out our node_modules folder based on package.json. Then we used yarn, an improvement to npm in some eyes, to give us an easier to type build command (the npm equivalent would have been ```npm run build```).
+
+## How to Deploy
+
+1. In the build folder open up ```index.html```.  Optionally, install the Prettier extension for VSCode and use it to format the html that was built.  It'll look like this if you formatted it or else all on one line: [[/image/tsgdeploy1.png]]
+2. Webpack created our index.html files for us but I haven't found out yet how to change how it builds the relative paths.  For now, lets manually remove the first "/" from the ```link href``` and ```script src``` otherwise this will not render in Dynamics.
+3. You can now use your favorite web resource manager (or manual upload) to deploy ```build/index.html```, ```build/static/js/main.js```, and ```build/static/css/main.[hashcode].css```.  The only thing you need to be careful of is relative paths.  Make sure that when the files are uploaded that they follow a format similar to:
+    *  ```pt_/typescript-generator/static/js/main.js``` 
+    * ```pt_/typescript-generator/index.html```
+    * ```pt_/typescript-generator/static/css/main.[hashcode].css```
+
+In this section, the main hang-ups lie in the manual intervention currently involved in modifying the html and ensuring proper relative paths.  I don't anticipate these to be long-term issues.
+
+## How it generates Typescript Definition Files.. And why TypeScript Definition files Matter
+
