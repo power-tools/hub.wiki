@@ -13,4 +13,4 @@ _a listing of materials I'd recommend going through before starting your own Pow
 
 *so you've gone through the learning links, already have the working knowledge, or just like learning on the fly **(not recommended)**... Here's what's next:*
 
-* [How TypeScript Generator Works](/How-TypeScript-Generator-Works)
+* [How TypeScript Generator Works](How-TypeScript-Generator-Works)
