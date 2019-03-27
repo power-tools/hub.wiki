@@ -8,3 +8,9 @@ _a listing of materials I'd recommend going through before starting your own Pow
 * [Contribute to someone's repository](https://kbroman.org/github_tutorial/pages/fork.html) - this is a good guide on how to fork and pull request when you want to contribute
 * [Scott Durow's Killer TypeScript guide](https://community.dynamics.com/crm/b/develop1/archive/2018/07/17/let-s-start-typescript-part-2) - This saves a lot of time in that you use fiddler rules to avoid repeat deployments and get typescript in your debugging.
 * It wouldn't hurt to also have a foundational understanding of [nodejs](https://nodejs.org/en/about/), [webpack](https://webpack.js.org/), and [TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html) if you don't have it already.
+
+## Getting Started
+
+*so you've gone through the learning links, already have the working knowledge, or just like learning on the fly **(not recommended)**... Here's what's next:*
+
+* [How TypeScript Generator Works](/How-TypeScript-Generator-Works)
