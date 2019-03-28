@@ -33,5 +33,21 @@ Through this effort we've used several technologies.  We used GitHub to fork a r
 
 In this section, the main hang-ups lie in the manual intervention currently involved in modifying the html and ensuring proper relative paths.  I don't anticipate these to be long-term issues.
 
-## How it generates Typescript Definition Files.. And why TypeScript Definition files Matter
+## How the TypeScript Definition Files are Generated.. and why you might care
 
+Let's start in reverse order and address why you as a Dynamics 365 Customizer may care about TypeScript Definition files in a general sense and also specifically regarding this solution.  If you open up package.json in the typescript-generator folder you will notice under dev dependencies that we have a line for ```@types/xrm```.  I installed this package using npm in order to aide me in the development of TypeScript Generator.  Take a look at example use in ```src/components/processOption.tsx```.  On line 9 you'll see the following
+
+```
+const url = parent.Xrm.Page.context.getClientUrl();
+```
+
+Take a moment to hover over the words url and getClientUrl().  That context you are receiving regarding the method and it's return object is a result of having a TypeScript Defintion file for the Xrm object using ```@types/xrm```.  Now delete ```.Page.context.getClientUrl();``` and type "." You'll now see intellisense of all the methods and properties associated with the Xrm object and get typeahead functionality as well.  This is another benefit of using TypeScript Definition Files.
+
+This is the generic use case, one that spans across all implementations of Dynamics 365. But what about having this functionality specific to the schema of your Dynamics 365 instance?  That's where TypeScript Generator comes in.  Now that you have TypeScript Generator locked and loaded in a Dynamics 365 Instance I'd like for you to use it and download a definition file for the Contact Entity.  Bring that downloaded file into the root of the typescript-generator folder. Now put a few carriage returns in any of the ```.tsx``` files and type the following:
+
+```
+const c: IContact = {
+  
+}   
+```
+Now type the letter 'f' inside the curly braces. You should be seeing all the schema names of the attributes of contact that start with the letter f along with their types.  This helps save a lot of time as developers don't need to go back and double check schema_names in the system or verify their typing. With typeahead functionality it also makes it so developers can't make easy mistakes involving capitilization, spelling, or not being an existant field.
