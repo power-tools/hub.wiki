@@ -1,5 +1,3 @@
-under construction 👷
-
 To understand how TypeScript Generator works I offer up a crash course. It is assumed that you are familiar with the learning links prior to starting this and that you enjoy large walls of text.
 
 ## How to Build
