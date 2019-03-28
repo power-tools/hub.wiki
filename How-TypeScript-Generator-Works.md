@@ -24,7 +24,7 @@ Through this effort we've used several technologies.  We used GitHub to fork a r
 
 ## How to Deploy
 
-1. In the build folder open up ```index.html```.  Optionally, install the Prettier extension for VSCode and use it to format the html that was built.  It'll look like this if you formatted it or else all on one line: [[/image/tsgdeploy1.png]]
+1. In the build folder open up ```index.html```.  Optionally, install the Prettier extension for VSCode and use it to format the html that was built.  It'll look like this if you formatted it or else all on one line: [[/images/tsgdeploy1.png]]
 2. Webpack created our index.html file for us but I haven't found out yet how to change how it builds the relative paths.  For now, lets manually remove the first "/" from the ```link href``` and ```script src``` otherwise this will not render in Dynamics.
 3. You can now use your favorite web resource manager (or manual upload) to deploy ```build/index.html```, ```build/static/js/main.js```, and ```build/static/css/main.[hashcode].css```.  The only thing you need to be careful of is relative paths.  Make sure that when the files are uploaded that they follow a format similar to:
     *  ```pt_/typescript-generator/static/js/main.js``` 
