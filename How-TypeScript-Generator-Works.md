@@ -82,7 +82,7 @@ Along the way make sure to be hovering over and adding watches so you can see mo
 
 Through the process of walking through this course I've noticed some undesirable issues with the PowerTool that I'd like to fix. I'm going to walk through that here to show how the PowerTools enhancement path works currently.
 
-First, I am going to go in and update the GitHub repository link that shows in the upper right-hand corner of TypeScript Generator as it is out of date. To do that I go into `src/components/header/header.tsx` on line 12 and make the change the href to https://github.com/power-tools/hub.  I can then check my work by saving and then typing ```yarn build``` in the terminal.  Since I have Fiddler listening to my build folder a simple refresh in the browser shows the modified link.
+First, I am going to go in and update the GitHub repository link that shows in the upper right-hand corner of TypeScript Generator as it is out of date. To do that I go into `src/components/header/header.tsx` on line 12 and change the href to https://github.com/power-tools/hub.  I can then check my work by saving and then typing ```yarn build``` in the terminal.  Since I have Fiddler listening to my build folder a simple refresh in the browser shows the modified link.
 
 The next thing I noticed was that if I picked an entity that consisted of multiple words then the interface in the d.ts file was broken due to needing to be one word.  To fix this I added the following to processOption.tsx line 18.
 
@@ -90,14 +90,14 @@ The next thing I noticed was that if I picked an entity that consisted of multip
 const selectedEntityNoSpaces = selectedEntity.text.replace(/ +/g, "");
 ```
 
-And then modified line 53+54 to you selectedEntityNoSpaces
+And then modified line 53+54 to selectedEntityNoSpaces
 
 ```JavaScript
 tsoutput = tsoutput.replace('RootObject', `I${selectedEntityNoSpaces}`);
 fileDownload(tsoutput, `${selectedEntityNoSpaces}.d.ts`);
 ```
 
-After a build and a refresh the issue is resolved.  Finally, I noticed that earlier when I created a contact entity using a downloaded d.ts file as part of this course that it stated that it was missing required fields.  In TypeScript, if a property of an interface doesnt have a ```?``` after it then it is assumed to be a required field.  To solve this I will do the following:
+After a build and a refresh the issue is resolved.  Finally, I noticed that earlier when I created a contact entity using a downloaded d.ts file as part of this course that VSCode stated that it was missing required fields.  In TypeScript, if a property of an interface doesnt have a ```?``` after it then it is assumed to be a required field. And you cannot build if you instantiate an object that doesn't have all of it's required fields.  The compiler will catch and throw an error. To solve this I will do the following:
 
 ```JavaScript
 // line 10 of processOption.tsx I added the required field metadata to the retrieval
@@ -129,6 +129,6 @@ export interface IAttributeMetadata {
 
 After saving and building my changes and refreshing the browser everything looks great as fiddler injects my changes and the output file now has ? marks for unrequired fields and doesn't for required fields.  Next I verify my changes can deploy and package up my solution by replacing main.js in Dynamics 365 with the latest from my build folder.  After publishing customizations, turning off fiddler, and refreshing the browser I verified that all my changes work on deploy.
 
-We're in the home stretch now.  I export the latest solution and add it to the forked repository on my local machine. In the root where the other unmanaged solution lives.  I follow the contibute to other's repository learning link from here on out to push the changes to my personal repo and then request a pull request back into power-tools/hub master branch. And then I accepted the pull request as the owner and merged the changes you can see it all here: <https://github.com/power-tools/hub/pull/2/files>
+We're in the home stretch now.  I export the latest solution and add it to the forked repository on my local machine. In the root where the other unmanaged solution lives.  I follow the contribute to other's repository learning link from here on out to push the changes to my personal repo and then request a pull request back into power-tools/hub master branch. And then I accepted the pull request as the owner and merged the changes. You can see it all here: <https://github.com/power-tools/hub/pull/2/files>
 
 If you've made it this far great job :clap:  That was a a real gauntlet to document out so I can only imagine how difficult it was to follow.  You're now ready to make your own PowerTools solutions.
