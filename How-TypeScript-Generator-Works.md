@@ -80,7 +80,7 @@ Along the way make sure to be hovering over and adding watches so you can see mo
 
 ## How To Enhance TypeScript Generator
 
-Through the process of walking through this course I've noticed some undesirable issues with the PowerTool that I'd like to fix. I'm going to walk through that here to show how the PowerTools enhancement path works currently. ****Note: You need to have the latest PowerTools Solution installed on the CRM Org so that you can package enhancements into it.**
+Through the process of walking through this course I've noticed some undesirable issues with the PowerTool that I'd like to fix. I'm going to walk through that here to show how the PowerTools enhancement path works currently. ****Note: You need to have the latest PowerTools Solution installed on the CRM Org you're working in so that you can package enhancements into it.**
 
 First, I am going to go in and update the GitHub repository link that shows in the upper right-hand corner of TypeScript Generator as it is out of date. To do that I go into `src/components/header/header.tsx` on line 12 and change the href to https://github.com/power-tools/hub.  I can then check my work by saving and then typing ```yarn build``` in the terminal.  Since I have Fiddler listening to my build folder a simple refresh in the browser shows the modified link.
 
