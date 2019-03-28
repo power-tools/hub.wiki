@@ -20,7 +20,7 @@ To understand how TypeScript Generator works I offer up a crash course. It is as
 
 6. Type in ```yarn build``` into the terminal.  When this completes you should notice a build folder has been created.  That has all the necessary files to render TypeScript Generator in a Dynamics 365 instance without PowerTools.
 
-Through this effort we've used several technologies.  We used GitHub to fork a repo.  We used command line because we're grown-ups :grin: We used git bash to clone that repo to our desktop and add remotes.  We used VSCode as our IDE.  Then we used node package manager, which is packaged with NodeJS, to flesh out our node_modules folder based on package.json. Then we used yarn, an improvement to npm in some eyes, to give us an easier to type build command (the npm equivalent would have been ```npm run build```).
+Through this effort we've used several technologies.  We used GitHub to fork a repo.  We used command line because we're grown-ups :grin: We used git bash to clone that repo to our desktop and add remotes.  We used VSCode as our IDE.  Then we used node package manager, which is packaged with NodeJS, to flesh out our node_modules folder based on package.json. Then we used yarn, an improvement to npm in some eyes, to give us an easier to type build command (the npm equivalent would have been ```npm run build```).  That build command leveraged webpack, webpack plugins, babel, and tons of other voodoo to build minified production files that turn our fancy React project into something that renders and can be debugged in Dynamics 365. Neat.
 
 ## How to Deploy
 
@@ -37,7 +37,7 @@ In this section, the main hang-ups lie in the manual intervention currently invo
 
 Let's start in reverse order and address why you as a Dynamics 365 Customizer may care about TypeScript Definition files in a general sense and also specifically regarding this solution.  If you open up package.json in the typescript-generator folder you will notice under dev dependencies that we have a line for ```@types/xrm```.  I installed this package using npm in order to aide me in the development of TypeScript Generator.  Take a look at example use in ```src/components/processOption.tsx```.  On line 9 you'll see the following
 
-```
+```TypeScript
 const url = parent.Xrm.Page.context.getClientUrl();
 ```
 
@@ -45,7 +45,7 @@ Take a moment to hover over the words url and getClientUrl().  That context you 
 
 This is the generic use case, one that spans across all implementations of Dynamics 365. But what about having this functionality specific to the schema of your Dynamics 365 instance?  That's where TypeScript Generator comes in.  Now that you have TypeScript Generator locked and loaded in a Dynamics 365 Instance I'd like for you to use it and download a definition file for the Contact Entity.  Bring that downloaded file into the root of the typescript-generator folder. Now put a few carriage returns in any of the ```.tsx``` files and type the following:
 
-```
+```TypeScript
 const c: IContact = {
   
 }   
