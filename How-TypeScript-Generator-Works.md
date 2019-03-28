@@ -1,6 +1,6 @@
 under construction 👷 
 
-To understand how TypeScript Generator works I offer up a crash course. It is assumed that you are familiar with the learning links prior to starting this.
+To understand how TypeScript Generator works I offer up a crash course. It is assumed that you are familiar with the learning links prior to starting this and that you enjoy large walls of text.
 
 ## How to Build
 
@@ -25,7 +25,7 @@ Through this effort we've used several technologies.  We used GitHub to fork a r
 ## How to Deploy
 
 1. In the build folder open up ```index.html```.  Optionally, install the Prettier extension for VSCode and use it to format the html that was built.  It'll look like this if you formatted it or else all on one line: [[/image/tsgdeploy1.png]]
-2. Webpack created our index.html files for us but I haven't found out yet how to change how it builds the relative paths.  For now, lets manually remove the first "/" from the ```link href``` and ```script src``` otherwise this will not render in Dynamics.
+2. Webpack created our index.html file for us but I haven't found out yet how to change how it builds the relative paths.  For now, lets manually remove the first "/" from the ```link href``` and ```script src``` otherwise this will not render in Dynamics.
 3. You can now use your favorite web resource manager (or manual upload) to deploy ```build/index.html```, ```build/static/js/main.js```, and ```build/static/css/main.[hashcode].css```.  The only thing you need to be careful of is relative paths.  Make sure that when the files are uploaded that they follow a format similar to:
     *  ```pt_/typescript-generator/static/js/main.js``` 
     * ```pt_/typescript-generator/index.html```
@@ -50,4 +50,6 @@ const c: IContact = {
   
 }   
 ```
-Now type the letter 'f' inside the curly braces. You should be seeing all the schema names of the attributes of contact that start with the letter f along with their types.  This helps save a lot of time as developers don't need to go back and double check schema_names in the system or verify their typing. With typeahead functionality it also makes it so developers can't make easy mistakes involving capitilization, spelling, or not being an existant field.
+Now type the letter 'f' inside the curly braces. You should be seeing all the schema names of the attributes of contact that start with the letter f along with their types.  This helps save a lot of time as developers don't need to go back and double check schema names in the system or verify their typing. With typeahead functionality it also makes it so developers can't make easy mistakes involving capitilization, spelling, or not being an existant field.
+
+Alright so that's the value proposition.  Keep in mind that TypeScript Generator is still in it's infancy and does not yet match the functionality of the XrmToolbox version. It will soon though.  Let's now learn how these definition files are being generated.  Now would be a great time for you to circle back on Scott Durow's Killer TypeScript guide as we will be using it to step through some code.  If you don't have it already, install Fiddler and configure it so that you have two rules like what were in that learning link except the regex is modified to match the relative path of the main.js file you deployed. If all went according to plan you should see this when you open Chrome Dev Tools against TypeScript Generator in your browser: [[/images/tsgdebug1.png]]  
