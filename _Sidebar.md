@@ -10,5 +10,5 @@
 
 * [How PowerTools is Structured](How-PowerTools-Is-Structured)
 * [How TypeScript Generator Works](How-TypeScript-Generator-Works)
-* [How to Build the Next PowerTool Solution](How-To-Build-The-Next-PowerTool)
+* [How to Build the Next PowerTools Solution](How-To-Build-The-Next-PowerTool)
 
