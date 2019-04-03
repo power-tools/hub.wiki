@@ -12,3 +12,5 @@
 * [How TypeScript Generator Works](How-TypeScript-Generator-Works)
 * [How to Build the Next PowerTools Solution](How-To-Build-The-Next-PowerTool)
 
+**Discord Channel**
+* <https://discord.gg/HvkM6dG>
