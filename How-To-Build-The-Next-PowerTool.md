@@ -1,6 +1,6 @@
 # The Next PowerTools Solution
 
-Honestly, I'm not sure what the next PowerTools solution will look like. I also don't want dictate how people go about their creative process as I feel that could have an impact on the quality of solutions the community comes up with.  That being said, I do have a few ideas and observations I'd like to share
+Honestly, I'm not sure what the next community-built PowerTools solution will look like. I also don't want dictate how people go about their creative process as I feel that could have an impact on the quality of solutions the community comes up with.  That being said, I do have a few ideas and observations I'd like to share
 
 ## Discord
 
