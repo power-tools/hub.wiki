@@ -28,7 +28,7 @@ Through this effort we've used several technologies. We used GitHub to fork a re
    - `pt_/typescript-generator/index.html`
    - `pt_/typescript-generator/static/css/main.[hashcode].css`
 
-In this section, the main hang-ups lie in the manual intervention currently involved in modifying the html and ensuring proper relative paths. I don't anticipate these to be long-term issues.
+In this section, the main hang-ups lie in the manual intervention currently involved in modifying the html and ensuring proper relative paths. I don't anticipate these to be long-term issues **I've fixed this with the latest power tools create react app and plan to backfill so this solution is built using it**.
 
 ## How the TypeScript Definition Files are Generated.. and why you might care
 
