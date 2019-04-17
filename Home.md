@@ -16,4 +16,4 @@ _a listing of materials I'd recommend going through before starting your own Pow
 * [How PowerTools is Structured](How-PowerTools-Is-Structured)
 * [How TypeScript Generator Works](How-TypeScript-Generator-Works)
 * [How to Build the Next PowerTools Solution](How-To-Build-The-Next-PowerTool)
-* [Components and the Rich Text Editor](Components-Rich-Text-Editor)
+* [Components and the Rich Text Editor](Components-and-the-Rich-Text-Editor)
