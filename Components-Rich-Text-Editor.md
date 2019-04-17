@@ -40,4 +40,4 @@ Upon building and deploying the code you get a simple richtext editor in Dynamic
 
 [[/images/richtexteditor.png]]
 
-It can be viewed and extracted to your own solution via the latest PowerTools Solution and/or directly source control.  I didn't feel that this component was meant for npm as it is a direct port of ReactQuill.
+It can be viewed and extracted to your own solution via the latest PowerTools Solution and/or directly from source control.  I didn't feel that this component was meant for npm as it is a direct port of ReactQuill.
