@@ -2,7 +2,7 @@
 
 As PowerTools is built using the React Framework I decided that a natural next step was to start adopting one of it's fundamental structures: the component.
 
-As per <https://reactjs.org/docs/components-and-props.html> a Component can be defined as such:
+As per <https://reactjs.org/docs/components-and-props.html>:
 
 > Components let you split the UI into independent, reusable pieces, and think about each piece in isolation
 
