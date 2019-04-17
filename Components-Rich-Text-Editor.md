@@ -14,7 +14,7 @@ This component was built out of a functional need for an upcoming PowerTools sol
 
 The underlying functionality is dead simple and was implemented as such:
 
-1. A new PowerTools Create React app was made by typing in console: ```yarn create react-app richtext-editor --scripts-version pt-react-scripts --typescript   ```
+1. A new PowerTools Create React app was made by typing in a console: ```yarn create react-app richtext-editor --scripts-version pt-react-scripts --typescript   ```
 2. The boiler plate code was removed from App.tsx
 3. React-Quill was added by typing this in the terminal: ```yarn add react-quill```
 4. App.tsx changed to this:
