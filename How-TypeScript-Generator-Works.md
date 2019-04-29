@@ -52,7 +52,7 @@ Now type the letter 'f' inside the curly braces. You should be seeing all the sc
 
 Alright so that's the value proposition. Keep in mind that TypeScript Generator is still in it's infancy and does not yet match the functionality of the XrmToolbox version. It will soon though. Let's now learn how these definition files are being generated. Now would be a great time for you to circle back on Scott Durow's Killer TypeScript guide as we will be using it to step through some code. If you don't have it already, install Fiddler and configure it so that you have two rules like what were in that learning link except the regex is modified to match the relative path of the main.js file you deployed. If all went according to plan you should see this when you open Chrome Dev Tools against TypeScript Generator in your browser:
 
-[[/images/tsgdebug1.png]]
+[[/images/tsgdebug2.png]]
 
 Now put breakpoints in the following places and step through the code by hitting f5 and then f8 (it will provide you more context than I could adequately write):
 
