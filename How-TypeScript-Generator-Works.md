@@ -6,7 +6,7 @@ To understand how TypeScript Generator works I offer up a crash course. It is as
 
 2. Now let's ensure you have some pre-requisites installed:
    - VSCode or a similar lightweight nodejs centric editor (but let's be real VSCode is awesome)
-   - NodeJS
+   - NodeJS latest LTS version
    - git bash
 3. Now, clone the repo to your desktop by hitting the clone button on the forked repo. I like to do it this way:
 
@@ -21,14 +21,14 @@ Through this effort we've used several technologies. We used GitHub to fork a re
 
 ## How to Deploy
 
-1. In the build folder open up `index.html`. Optionally, install the Prettier extension for VSCode and use it to format the html that was built. It'll look like this if you formatted it or else all on one line: [[/images/tsgdeploy1.png]]
-2. Webpack created our index.html file for us but I haven't found out yet how to change how it builds the relative paths. For now, lets manually remove the first "/" from the `link href` and `script src` otherwise this will not render in Dynamics.
-3. You can now use your favorite web resource manager (or manual upload) to deploy `build/index.html`, `build/static/js/main.js`, and `build/static/css/main.[hashcode].css`. The only thing you need to be careful of is relative paths. Make sure that when the files are uploaded that they follow a format similar to:
-   - `pt_/typescript-generator/static/js/main.js`
-   - `pt_/typescript-generator/index.html`
-   - `pt_/typescript-generator/static/css/main.[hashcode].css`
+~~1. In the build folder open up `index.html`. Optionally, install the Prettier extension for VSCode and use it to format the html that was built. It'll look like this if you formatted it or else all on one line: [[/images/tsgdeploy1.png]]
+2. Webpack created our index.html file for us but I haven't found out yet how to change how it builds the relative paths. For now, lets manually remove the first "/" from the `link href` and `script src` otherwise this will not render in Dynamics.~~ <-- no longer required due to pt create react app rebase.
 
-In this section, the main hang-ups lie in the manual intervention currently involved in modifying the html and ensuring proper relative paths. I don't anticipate these to be long-term issues **I've fixed this with the latest power tools create react app and plan to backfill so this solution is built using it**.
+3. You can now use your favorite web resource manager (or manual upload) to deploy `build/index.html`, `build/main.js`, `build/1.chunk.js`, and `build/main.css`. The only thing you need to be careful of is relative paths. Make sure that when the files are uploaded that they follow a format similar to:
+   - `pt_/typescript-generator/main.js`
+   - `pt_/typescript-generator/1.chunk.js`
+   - `pt_/typescript-generator/index.html`
+   - `pt_/typescript-generator/main.css`
 
 ## How the TypeScript Definition Files are Generated.. and why you might care
 
@@ -57,23 +57,17 @@ Alright so that's the value proposition. Keep in mind that TypeScript Generator 
 Now put breakpoints in the following places and step through the code by hitting f5 and then f8 (it will provide you more context than I could adequately write):
 
 ```
---static
-    --js
-        --components
-            App.tsx
-                line 14
-                line 22
-                line 23
-            useOptions.tsx
-                line 8
-                line 12
-                line 19
-                line 28
-            processOption.tsx
-                line 10
-                line 17
-                line 25
-                line 51 + 52
+--typescript-generator
+    --components/app
+        App.tsx
+            line 14
+            line 18
+            line 23
+        processOption.tsx
+            line 10
+            line 17
+            line 25
+            line 51 + 52
 ```
 
 Along the way make sure to be hovering over and adding watches so you can see more context on the objects being used. Some of these breakpoint hit onLoad and some of them require you to select an entity(s) and click "Generate"
