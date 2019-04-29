@@ -8,6 +8,12 @@ As per <https://reactjs.org/docs/components-and-props.html>:
 
 Why I think this works great in the PowerTools world is because the community can create small, reusable, ui components that can be used to create larger PowerTools Solutions.  To get the ball rolling, I've created (and will continue to create) an example component called the richtext editor.  Depending on the portability of a given component, the goal is also to have these components live in npm so that they can be added to a PowerTools solution using the command line.
 
+**Update: There is now an npm package called pt-components to use in your solution:**
+
+```bash
+$ yarn add pt-components
+```
+
 ## The Rich Text Editor
 
 This component was built out of a functional need for an upcoming PowerTools solution that will provide a means of building Training content in Dynamics leveraging OOTB training functionality for non-technical resources.
