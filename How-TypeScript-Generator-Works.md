@@ -21,7 +21,7 @@ Through this effort we've used several technologies. We used GitHub to fork a re
 
 ## How to Deploy
 
-~~1. In the build folder open up `index.html`. Optionally, install the Prettier extension for VSCode and use it to format the html that was built. It'll look like this if you formatted it or else all on one line: [[/images/tsgdeploy1.png]]
+~~1. In the build folder open up `index.html`. Optionally, install the Prettier extension for VSCode and use it to format the html that was built. It'll look like this if you formatted it or else all on one line: formerimage
 2. Webpack created our index.html file for us but I haven't found out yet how to change how it builds the relative paths. For now, lets manually remove the first "/" from the `link href` and `script src` otherwise this will not render in Dynamics.~~ <-- no longer required due to pt create react app rebase.
 
 3. You can now use your favorite web resource manager (or manual upload) to deploy `build/index.html`, `build/main.js`, `build/1.chunk.js`, and `build/main.css`. The only thing you need to be careful of is relative paths. Make sure that when the files are uploaded that they follow a format similar to:
